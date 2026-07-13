@@ -130,4 +130,3 @@ Released under **MIT License**\. Free for personal learning, enterprise projects
 
 We will continuously update and optimize the AI development specifications to adapt to more LLM scenarios and microservice iteration requirements\.
 
-> （注：部分内容可能由 AI 生成）
